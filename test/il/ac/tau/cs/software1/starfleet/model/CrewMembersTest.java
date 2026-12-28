@@ -91,6 +91,10 @@ class CrewMembersTest {
 
         assertEquals(noa, sameNoa);
         assertEquals(noa.hashCode(), sameNoa.hashCode(), "equal objects have the same hash code");
+        Cylon cylonNoa = new Cylon("Noa", 5, 2, 6);
+        assertEquals(noa, cylonNoa);
+        assertEquals(cylonNoa, noa);
+        assertEquals(noa.hashCode(), cylonNoa.hashCode(), "equal crew members share a hash code");
         assertNotEquals(noa, shir);
         assertNotEquals(noa, null);
         assertNotEquals(noa, "Noa");
