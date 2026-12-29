@@ -102,7 +102,6 @@ public class StarfleetManager {
 
 	/*
 	 * Returns the average age of all officers serving on board of the given fleet's ships.
-	 * This method is given to you as well, but it has a bug: see Question 10.
 	 */
 	public static float getAverageAgeOfFleetOfficers(Collection<Spaceship> fleet) {
 		int sumOfAges = 0;
@@ -115,7 +114,7 @@ public class StarfleetManager {
 				}
 			}
 		}
-		return sumOfAges / numberOfOfficers;
+		return (float) sumOfAges / numberOfOfficers;
 	}
 
 	/*
